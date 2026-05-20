@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ហាង លក់ឥវ៉ាន់គ្រប់ប្រភេទ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>ហាងឥវ៉ាន់</h1>
+        <p>ទិញផលិតផលគ្រប់ប្រភេទ ងាយស្រួល និងរហ័ស</p>
+      </div>
+      <button class="cart-toggle" id="cartToggle" aria-label="បើករបារទំនិញ">
+        កន្ត្រក (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div>
+        <h2>ទិញទំនិញទាំងអស់ដោយមិនចាំបាច់ចាកចេញពីផ្ទះ</h2>
+        <p>ផលិតផលថ្មីៗពីអេឡិចត្រូនិច សម្លៀកបំពាក់ សម្ភារៈផ្ទះ និងរបស់ប្រើប្រាស់ប្រចាំថ្ងៃ។</p>
+        <a class="btn primary" href="#featured">មើលផលិតផល</a>
+      </div>
+      <img src="https://via.placeholder.com/520x380?text=ហាង+លក់ឥវ៉ាន់" alt="ហាងលក់ឥវ៉ាន់" />
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="highlights">
+      <article>
+        <h3>ដឹកជញ្ជូនរហ័ស</h3>
+        <p>ដឹកជញ្ជូនឆាប់រហ័សគ្រប់កន្លែងក្នុងប្រទេស។</p>
+      </article>
+      <article>
+        <h3>ថែមទាំងមានការធានា</h3>
+        <p>ផលិតផលគ្រប់មុខមានការធានាគុណភាព។</p>
+      </article>
+      <article>
+        <h3>ទំនិញច្រើនជម្រើស</h3>
+        <p>ទិញសម្រួលសម្រាប់គ្រួសារ និងការិយាល័យ។</p>
+      </article>
+    </section>
+
+    <section id="featured" class="product-grid">
+      <div class="section-header">
+        <h2>ផលិតផលពេញនិយម</h2>
+        <p>ជ្រើសរើសពីផលិតផលគុណភាព និងតម្លៃសមរម្យ។</p>
+      </div>
+      <div class="grid">
+        <article class="product-card" data-name="កាមេរ៉ា ស្មាត" data-price="45.00">
+          <img src="https://via.placeholder.com/400x250?text=កាមេរ៉ា" alt="កាមេរ៉ា ស្មាត">
+          <div class="card-body">
+            <h3>កាមេរ៉ា ស្មាត</h3>
+            <p>កាមេរ៉ាកម្រិតខ្ពស់សម្រាប់ថតរូប និងផ្សាយបន្តផ្ទាល់។</p>
+            <span class="price">$45.00</span>
+            <button class="btn secondary add-to-cart">បញ្ចូលក្នុងកន្ត្រក</button>
+          </div>
+        </article>
+        <article class="product-card" data-name="សម្លៀកបំពាក់ថ្មី" data-price="29.00">
+          <img src="https://via.placeholder.com/400x250?text=សម្លៀកបំពាក់" alt="សម្លៀកបំពាក់ថ្មី">
+          <div class="card-body">
+            <h3>សម្លៀកបំពាក់ថ្មី</h3>
+            <p>សម្លៀកបំពាក់ម៉ូដថ្មីសម្រាប់ប្រើប្រាស់ក្នុងថ្ងៃខុសៗគ្នា។</p>
+            <span class="price">$29.00</span>
+            <button class="btn secondary add-to-cart">បញ្ចូលក្នុងកន្ត្រក</button>
+          </div>
+        </article>
+        <article class="product-card" data-name="ឧបករណ៍ផ្ទះ" data-price="22.00">
+          <img src="https://via.placeholder.com/400x250?text=ឧបករណ៍ផ្ទះ" alt="ឧបករណ៍ផ្ទះ">
+          <div class="card-body">
+            <h3>ឧបករណ៍ផ្ទះ</h3>
+            <p>ឧបករណ៍ទំនើបសម្រាប់ចម្អិនម្ហូប និងថែទាំគេហដ្ឋាន។</p>
+            <span class="price">$22.00</span>
+            <button class="btn secondary add-to-cart">បញ្ចូលក្នុងកន្ត្រក</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header">
+      <h2>កន្ត្រករបស់អ្នក</h2>
+      <button class="close-cart" id="closeCart" aria-label="បិទកន្ត្រក">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">កំពុងទទេ។ បន្ថែមទំនិញបន្ទាប់ពីចុច "បញ្ចូលក្នុងកន្ត្រក"។</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>សរុប</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn primary checkout-btn">ទិញឥឡូវនេះ</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ហាង លក់ឥវ៉ាន់គ្រប់ប្រភេទ | ផ្តល់សេវាកម្មទំនិញទាន់ពេល និងការទូទាត់សុវត្ថិភាព</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
