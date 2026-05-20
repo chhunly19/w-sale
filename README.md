@@ -1,5 +1,8 @@
 # ហាង លក់ឥវ៉ាន់គ្រប់ប្រភេទ
 
+GitHub repository: https://github.com/chhunly19/w-sale
+Live website: https://wsale.vercel.app
+
 ឈុតគំរូនេះគឺជា website លក់ទំនិញដែលមាន cart និងផលិតផលពេញនិយម។ វាអាច upload ឬ deploy ទៅ Vercel ជាកម្មវិធី static site បានយ៉ាងងាយស្រួល។
 
 ## របៀបប្រើ
